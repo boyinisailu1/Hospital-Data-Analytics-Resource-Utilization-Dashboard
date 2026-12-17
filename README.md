@@ -119,6 +119,12 @@ The project focuses on transforming raw hospital data into meaningful insights t
 - Business Intelligence
 - Analytical Problem-Solving
 
+<img width="1920" height="1080" alt="Screenshot (232)" src="https://github.com/user-attachments/assets/a7a73540-cdd8-4827-8d28-68718cccce8c" />
+<img width="1920" height="1080" alt="Screenshot (234)" src="https://github.com/user-attachments/assets/8e826b80-ae05-486a-89a1-9a83e36820ac" />
+<img width="1920" height="1080" alt="Screenshot (233)" src="https://github.com/user-attachments/assets/d04690f3-d54f-424f-9819-35ca8a2ab700" />
+
+
+
 ## 👨‍💻 Author
 
 **Boyini Sailu**
